@@ -23,12 +23,13 @@ export type Database = {
           entity_type: string
           id: string
           ip_address: unknown
-          metadata: Json
+          metadata: NonNullable<Json>
           new_data: Json | null
           old_data: Json | null
           target_user_id: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id?: string | null
@@ -37,7 +38,7 @@ export type Database = {
           entity_type: string
           id?: string
           ip_address?: unknown
-          metadata?: Json
+          metadata?: NonNullable<Json>
           new_data?: Json | null
           old_data?: Json | null
           target_user_id?: string | null
@@ -51,7 +52,7 @@ export type Database = {
           entity_type?: string
           id?: string
           ip_address?: unknown
-          metadata?: Json
+          metadata?: NonNullable<Json>
           new_data?: Json | null
           old_data?: Json | null
           target_user_id?: string | null
@@ -77,6 +78,7 @@ export type Database = {
           trail_name: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           certificate_code?: string
           course_id?: string | null
@@ -139,6 +141,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string | null
           course_id: string
@@ -194,6 +197,7 @@ export type Database = {
           trailer_url: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cover_url?: string | null
           created_at?: string
@@ -270,6 +274,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           access_type?: Database["public"]["Enums"]["access_type"]
           course_id?: string | null
@@ -337,6 +342,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content?: string
           created_at?: string
@@ -374,6 +380,7 @@ export type Database = {
           user_id: string
           watch_time_sec: number
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string | null
           id?: string
@@ -406,7 +413,7 @@ export type Database = {
       }
       lessons: {
         Row: {
-          attachments: Json
+          attachments: NonNullable<Json>
           content_md: string | null
           content_type: Database["public"]["Enums"]["lesson_content_type"]
           created_at: string
@@ -420,8 +427,9 @@ export type Database = {
           updated_at: string
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
-          attachments?: Json
+          attachments?: NonNullable<Json>
           content_md?: string | null
           content_type?: Database["public"]["Enums"]["lesson_content_type"]
           created_at?: string
@@ -436,7 +444,7 @@ export type Database = {
           video_url?: string | null
         }
         Update: {
-          attachments?: Json
+          attachments?: NonNullable<Json>
           content_md?: string | null
           content_type?: Database["public"]["Enums"]["lesson_content_type"]
           created_at?: string
@@ -470,6 +478,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           course_id: string
           created_at?: string
@@ -518,6 +527,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount_cents?: number
           course_id?: string | null
@@ -586,6 +596,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           bio?: string | null
@@ -617,7 +628,7 @@ export type Database = {
           conflict_payload: Json | null
           conflict_status: string | null
           created_at: string
-          data: Json
+          data: NonNullable<Json>
           error_message: string | null
           id: string
           last_synced_at: string | null
@@ -629,11 +640,12 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           conflict_payload?: Json | null
           conflict_status?: string | null
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           error_message?: string | null
           id?: string
           last_synced_at?: string | null
@@ -649,7 +661,7 @@ export type Database = {
           conflict_payload?: Json | null
           conflict_status?: string | null
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           error_message?: string | null
           id?: string
           last_synced_at?: string | null
@@ -666,7 +678,7 @@ export type Database = {
       sync_conflicts: {
         Row: {
           app_updated_at: string | null
-          app_version: Json
+          app_version: NonNullable<Json>
           created_at: string
           id: string
           resolution: string | null
@@ -675,11 +687,12 @@ export type Database = {
           resolved_by: string | null
           sheet_row_id: string
           sheet_updated_at: string | null
-          sheet_version: Json
+          sheet_version: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           app_updated_at?: string | null
-          app_version: Json
+          app_version: NonNullable<Json>
           created_at?: string
           id?: string
           resolution?: string | null
@@ -688,11 +701,11 @@ export type Database = {
           resolved_by?: string | null
           sheet_row_id: string
           sheet_updated_at?: string | null
-          sheet_version: Json
+          sheet_version: NonNullable<Json>
         }
         Update: {
           app_updated_at?: string | null
-          app_version?: Json
+          app_version?: NonNullable<Json>
           created_at?: string
           id?: string
           resolution?: string | null
@@ -701,7 +714,7 @@ export type Database = {
           resolved_by?: string | null
           sheet_row_id?: string
           sheet_updated_at?: string | null
-          sheet_version?: Json
+          sheet_version?: NonNullable<Json>
         }
         Relationships: [
           {
@@ -729,6 +742,7 @@ export type Database = {
           trigger: string
           triggered_by: string | null
         }
+        ComputedFields: never
         Insert: {
           conflicts?: number
           direction: string
@@ -769,6 +783,7 @@ export type Database = {
           trail_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -808,6 +823,7 @@ export type Database = {
           status: Database["public"]["Enums"]["content_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           color?: string | null
           cover_url?: string | null
@@ -845,6 +861,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -873,6 +890,7 @@ export type Database = {
           student_name: string | null
           trail_name: string | null
         }
+        ComputedFields: never
         Insert: {
           certificate_code?: string | null
           course_title?: string | null
@@ -899,7 +917,7 @@ export type Database = {
       }
     }
     Functions: {
-      admin_metrics: { Args: never; Returns: Json }
+      admin_metrics: { Args: Record<PropertyKey, never>; Returns: Json }
       grant_enrollment_from_payment: {
         Args: { _payment_id: string }
         Returns: string

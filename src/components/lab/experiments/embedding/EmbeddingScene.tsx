@@ -146,6 +146,10 @@ function Rig({ distance, autoRotate, wheelZoom, animate }: Pick<EmbeddingScenePr
     const touch = wheelZoom ? "none" : "pan-y";
     target.style.touchAction = touch;
     gl.domElement.style.touchAction = touch;
+    // A rolagem suave global (Lenis) captura a roda; com o zoom por roda ligado, o palco
+    // precisa ficar fora dela para a roda aproximar a nuvem em vez de rolar a página.
+    if (wheelZoom) target.setAttribute("data-lenis-prevent", "");
+    else target.removeAttribute("data-lenis-prevent");
   }, [target, gl, wheelZoom]);
   return (
     <OrbitControls
