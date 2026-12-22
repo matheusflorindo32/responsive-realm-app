@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "run_id": "01a29f6b-ea4b-745e-9448-7d262769e54c",
+  "refreshed_at": "2026-12-22T20:25:14.176541158Z",
+  "nudged_at": "2026-12-22T19:48:20.857Z",
+  "period": "15 a 22 de dezembro de 2026",
+  "window": {
+    "from": "2026-12-15",
+    "to": "2026-12-22",
+    "visits": 66
+  },
+  "reports": [],
+  "steps": [
+    {
+      "id": "public-course-catalog",
+      "lane": "required",
+      "title": "Mostrar os cursos no site público",
+      "status": "open",
+      "why": "1 de 66 visitas chegou à página de criar conta.",
+      "problem": "Visitantes não encontram os cursos nem como começar um",
+      "cause": "A página inicial e o menu não falam de cursos, só oferecem \"Entrar\", então quem chega não sabe que pode estudar e tirar certificado.",
+      "kind": "feature",
+      "source": "code",
+      "target": {
+        "metric": "Cursos concluídos com certificado emitido a cada mês",
+        "window_days": 30
+      },
+      "cta": "Criar a página de cursos",
+      "change": "Listar os cursos com botão de criar conta, no menu e no início, para o visitante começar.",
+      "message": "Quero que os visitantes encontrem os cursos no site público. Hoje a página inicial e o menu não mencionam cursos e só mostram o botão \"Entrar\": só 1 de 66 visitas da semana chegou à página de criar conta. Crie uma página de cursos que liste os cursos publicados (título, resumo, carga horária e que dá certificado) com um botão para criar conta, e coloque um link para ela no menu e na página inicial. Passo public-course-catalog do arquivo .lovable/north-star/next-steps.json.",
+      "journey_step": "Página inicial",
+      "context": "Semana de 15 a 22/12/2026: 66 visitas, nenhuma automatizada; 33 visitas na página inicial, 2 na página de entrar, 1 na de criar conta, 0 na área do aluno. 1 visita digitou o endereço /cursos e caiu na página de não encontrado. Menu público: Início, Conteúdos, Projetos, Manifesto, Sobre o fundador e Entrar. O certificado já é emitido sozinho quando o aluno conclui 100% das aulas."
+    },
+    {
+      "id": "request-course-access",
+      "lane": "required",
+      "title": "Deixar o aluno novo pedir acesso a um curso",
+      "status": "open",
+      "problem": "Alunos recém-cadastrados não conseguem pedir acesso a um curso",
+      "cause": "Depois do cadastro, a área do aluno mostra \"Fale com o administrador para receber acesso a cursos ou trilhas.\" sem botão nem contato, e o administrador não fica sabendo.",
+      "kind": "feature",
+      "source": "code",
+      "target": {
+        "metric": "Cursos concluídos com certificado emitido a cada mês",
+        "window_days": 30
+      },
+      "cta": "Adicionar \"Pedir acesso\"",
+      "change": "Pôr o botão na área do aluno vazia e os pedidos nas matrículas, para você liberar o acesso.",
+      "message": "Quero que um aluno recém-cadastrado consiga pedir acesso a um curso. Hoje a área do aluno sem cursos só diz \"Fale com o administrador para receber acesso a cursos ou trilhas.\", sem botão nem contato, e eu não fico sabendo de quem se cadastrou. Adicione nessa tela um botão \"Pedir acesso\" em que o aluno escolhe o curso, mostre esses pedidos no meu painel de matrículas com um botão para liberar o acesso, e me avise por email a cada novo pedido (pergunte qual email devo usar). Passo request-course-access do arquivo .lovable/north-star/next-steps.json.",
+      "context": "Hoje o acesso a curso só existe quando o administrador libera a matrícula no painel; não há pedido, compra nem inscrição pelo aluno. Nenhuma visita da semana chegou à área do aluno (66 visitas, nenhuma automatizada), então o passo se apoia no código."
+    },
+    {
+      "id": "replace-coming-soon-contents",
+      "lane": "polish",
+      "title": "Trocar os cartões \"Em breve\" da página Conteúdos",
+      "status": "open",
+      "why": "8 de 66 visitas abriram a página Conteúdos, a segunda mais vista.",
+      "problem": "Quem abre Conteúdos encontra só espaços reservados",
+      "cause": "A página diz \"Em produção\" e mostra seis cartões \"Em breve\", então quem clica no botão principal do início não acha nada para estudar.",
+      "kind": "change",
+      "source": "code",
+      "cta": "Mostrar conteúdos reais",
+      "change": "Pôr nos cartões aulas abertas ou cursos, para o visitante seguir para um curso.",
+      "message": "Quero que a página Conteúdos mostre algo real. Hoje ela diz \"Em produção\" e tem seis cartões \"Em breve\", e foi a segunda página mais vista da semana (8 de 66 visitas). Troque os cartões por aulas abertas ou pelos cursos, cada um levando à página do curso ou à criação de conta; pergunte-me quais conteúdos já posso mostrar. Passo replace-coming-soon-contents do arquivo .lovable/north-star/next-steps.json.",
+      "context": "Semana de 15 a 22/12/2026: 66 visitas, nenhuma automatizada; 8 visitas em Conteúdos. Os botões principais da página inicial levam a Conteúdos."
+    },
+    {
+      "id": "share-course-page",
+      "lane": "reach",
+      "title": "Divulgar a página de cursos nas suas redes",
+      "status": "open",
+      "why": "14 de 66 visitas vieram do Google, 2 do Facebook e 1 do Instagram.",
+      "problem": "Poucos futuros alunos chegam ao site ainda",
+      "cause": "O site ainda não tem um caminho direto das redes para um curso.",
+      "kind": "change",
+      "source": "growth",
+      "cta": "Publicar o link dos cursos",
+      "change": "Postar no Instagram e Facebook sobre um curso com certificado, para seguidores se inscreverem.",
+      "message": "Quero divulgar os cursos nas minhas redes. Esta semana 14 de 66 visitas vieram do Google, 2 do Facebook e 1 do Instagram. Escreva comigo um post curto para Instagram e Facebook apresentando um curso com certificado e chamando para a página de cursos; pergunte qual curso destacar. Passo share-course-page do arquivo .lovable/north-star/next-steps.json.",
+      "context": "Semana de 15 a 22/12/2026: 66 visitas, nenhuma automatizada; 38 sem origem, 14 do Google, 11 vindas do próprio domínio, 2 do Facebook, 1 do Instagram. Faz sentido depois do passo public-course-catalog. Use a skill marketing."
+    },
+    {
+      "id": "home-course-video",
+      "lane": "polish",
+      "title": "Mostrar um vídeo curto de um curso na página inicial",
+      "status": "open",
+      "problem": "Visitantes não veem como é estudar na Tropa Científica",
+      "cause": "O app não tem vídeo mostrando uma aula ou o certificado.",
+      "kind": "feature",
+      "source": "video",
+      "cta": "Criar um vídeo de um curso",
+      "change": "Mostrar no topo do início uma aula e o certificado no fim, para o visitante ver o que recebe.",
+      "message": "Quero um vídeo curto mostrando o que o aluno ganha num curso da Tropa Científica: uma aula em andamento e o certificado no fim. Ele vai aparecer na página inicial. Pergunte-me o estilo antes de começar. Passo home-course-video do arquivo .lovable/north-star/next-steps.json.",
+      "context": "33 de 66 visitas da semana passaram pela página inicial. Use a skill video-router; fazer um vídeo gasta créditos."
+    },
+    {
+      "id": "security-scan",
+      "lane": "launch",
+      "title": "Rodar uma verificação de segurança do app",
+      "status": "open",
+      "problem": "Ninguém conferiu se alunos podem ver ou mudar dados de outros",
+      "cause": "O app não tem uma verificação de segurança completa recente.",
+      "kind": "change",
+      "source": "security-scan",
+      "cta": "Rodar a verificação",
+      "change": "Conferir cadastro, área do aluno e certificados, para confirmar que cada aluno vê só o seu.",
+      "message": "Quero rodar uma verificação de segurança completa do app. Ele guarda contas de alunos, progresso nas aulas e certificados, e nunca passou por uma verificação completa. Passo security-scan do arquivo .lovable/north-star/next-steps.json.",
+      "context": "Última verificação de segurança completa: nunca. O app tem login de alunos, progresso de aulas, certificados e um painel de administração."
+    }
+  ]
+}
